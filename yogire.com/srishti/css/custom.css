@@ -1,0 +1,105 @@
+/***************************
+Add your custom styles below
+****************************/
+
+
+
+
+            .chat-with-us{
+                
+                position: fixed;
+                width: 80px;
+                height: 90px;
+                bottom: 10px;
+                right: 10px;
+                z-index: 50000;
+                
+                
+            }
+            
+             .chat-with-us img{
+                
+             
+                width: 50px;
+                height: 50px;
+                
+                
+                
+            }
+            
+            
+            
+            .chat-us-text{
+                background: white;
+                display: block;
+                color: black;
+                font-size: 0.60em;
+                border-radius: 24px;
+                 
+               width: 75px;
+                border: 1px solid #000;
+                padding: 0.2em 0.6em 0.2em 0.6em;
+               
+                
+            }
+
+
+
+@media all and (min-width:960px) and (max-width: 1024px) {
+  /* put your css styles in here */
+}
+
+@media all and (min-width:801px) and (max-width: 959px) {
+  /* put your css styles in here */
+}
+
+@media all and (min-width:769px) and (max-width: 800px) {
+  /* put your css styles in here */
+}
+
+@media all and (min-width:569px) and (max-width: 768px) {
+  /* put your css styles in here */
+}
+
+@media all and (min-width:481px) and (max-width: 568px) {
+  /* put your css styles in here */
+}
+
+@media all and (min-width:321px) and (max-width: 480px) {
+   h3, .h3 {
+    font-size: 1em;
+    line-height: 1.425em;
+}
+    
+    
+      .chat-us-text{
+                background: white;
+                display: block;
+                color: black;
+                font-size: 0.60em;
+                border-radius: 24px;
+                                width: 65px;
+                
+                border: 1px solid #000;
+               
+                
+            }
+
+    
+    
+   
+   
+}
+
+@media all and (min-width:0px) and (max-width: 320px) {
+  h3, .h3 {
+    font-size: 0.8em;
+    line-height: 1.425em;
+}
+   
+}
+
+.mainquote{
+    font-size: 22px;
+    font-family: 'Domine', serif;
+}
